@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-07T04:40:47.129Z",
+  "slug": "burwoodroadmotors",
+  "name": "Burwood Road Motors",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433831836",
+    "email": "burwoodroadmotors@hotmail.com",
+    "address": "247 Burwood Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/427895533913384"
+  },
+  "about": {
+    "overview": "After automotive repairs, Warrant of Fitness, car tune? Get in contact now: 03 383 1836"
+  },
+  "before": {
+    "url": "http://www.burwoodroadmotors.co.nz/",
+    "domain": "burwoodroadmotors.co.nz",
+    "finalUrl": "http://www.burwoodroadmotors.co.nz/",
+    "title": "Burwood Road Motors",
+    "pages": 4,
+    "score": 47,
+    "assessedAt": "2026-12-06T16:26:32.872Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://www.burwoodroadmotors.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "5 of 5 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/burwood-road-motors/",
+    "repoUrl": "https://github.com/tova-studio/burwood-road-motors",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-07T04:40:47.129Z"
+  }
+}
